@@ -1,0 +1,75 @@
+.contact__item {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.item__title {
+    font-family: "Fustat";
+    font-weight: 400;
+    font-size: 20px;
+    line-height: 90%;
+    color: #93ebdd;
+}
+
+.item__text {
+    font-family: "Fustat";
+    font-weight: 400;
+    font-size: 16px;
+    line-height: 90%;
+    color: #B5B5B5;
+}
+
+.contact__link {
+    display: flex;
+    gap: 40px;
+    align-items: center;
+}
+
+.footer {
+    background-color: #101010;
+    padding: 110px 0;
+}
+
+.footer__box {
+    display: flex;
+    justify-content: space-between;
+}
+
+.footer__list {
+    display: flex;
+    flex-direction: column;
+    gap: 40px;
+}
+
+.footer__link {
+    font-family: "Fustat";
+    font-weight: 400;
+    font-size: 16px;
+    line-height: 90%;
+    color: #93EBDD;
+}
+
+.footer__contact {
+    display: flex;
+    flex-direction: column;
+    gap: 40px;
+}
+
+.footer__tel {
+    font-family: "Fustat";
+    font-weight: 400;
+    font-size: 16px;
+    line-height: 90%;
+    color: #fff;
+}
+
+.footer__tel span {
+    margin-top: 20px;
+}
+
+.footer__follow {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
